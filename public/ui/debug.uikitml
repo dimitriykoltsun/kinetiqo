@@ -1,0 +1,118 @@
+<!--
+  Kinetiqo debug panel. Element ids used by src/ui/debug-panel.system.ts:
+  dbg-head, dbg-head-pct, dbg-left, dbg-right, dbg-squats, dbg-metrics, dbg-state.
+-->
+<style>
+  .panel-root {
+    flex-direction: column;
+    width: 420px;
+  }
+
+  .panel-content {
+    flex-direction: column;
+    gap: 10px;
+    padding-top: 22px;
+    padding-bottom: 22px;
+    padding-left: 22px;
+    padding-right: 22px;
+  }
+
+  .eyebrow {
+    color: #6b5a00;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 1.4px;
+  }
+
+  .eyebrow:dark {
+    color: #f5d90a;
+  }
+
+  .row {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .label {
+    color: #55575e;
+    font-size: 20px;
+  }
+
+  .label:dark {
+    color: #b7bac2;
+  }
+
+  .value {
+    color: #1c1d20;
+    font-size: 22px;
+    font-weight: 700;
+  }
+
+  .value:dark {
+    color: #fafaf7;
+  }
+
+  .counter {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 16px;
+    padding-right: 16px;
+    border-radius: 16px;
+    background-color: #f5d90a;
+  }
+
+  .counter-label {
+    color: #1d1e22;
+    font-size: 22px;
+    font-weight: 700;
+  }
+
+  .counter-value {
+    color: #1d1e22;
+    font-size: 44px;
+    font-weight: 700;
+  }
+
+  .state {
+    color: #55575e;
+    font-size: 16px;
+  }
+
+  .state:dark {
+    color: #9a9da5;
+  }
+</style>
+<Panel class="panel-root">
+  <div class="panel-content">
+    <div class="eyebrow">DEBUG</div>
+    <div class="counter">
+      <span class="counter-label">Squats</span>
+      <span id="dbg-squats" class="counter-value">0</span>
+    </div>
+    <div class="row">
+      <span class="label">Head height</span>
+      <span id="dbg-head" class="value">-</span>
+    </div>
+    <div class="row">
+      <span class="label">Of standing height</span>
+      <span id="dbg-head-pct" class="value">-</span>
+    </div>
+    <div class="row">
+      <span class="label">Left hand speed</span>
+      <span id="dbg-left" class="value">-</span>
+    </div>
+    <div class="row">
+      <span class="label">Right hand speed</span>
+      <span id="dbg-right" class="value">-</span>
+    </div>
+    <div class="row">
+      <span class="label">Height / arm span</span>
+      <span id="dbg-metrics" class="value">-</span>
+    </div>
+    <span id="dbg-state" class="state">-</span>
+  </div>
+</Panel>

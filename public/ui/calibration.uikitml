@@ -1,0 +1,93 @@
+<!--
+  Kinetiqo calibration panel. Element ids used by src/tracking/calibration.system.ts:
+  calib-status, calib-button, calib-button-label, xr-button, exit-button.
+  Panel/Button come from the Horizon kit; :dark styles apply at runtime.
+-->
+<style>
+  .panel-root {
+    flex-direction: column;
+    width: 420px;
+  }
+
+  .panel-content {
+    flex-direction: column;
+    gap: 8px;
+    padding-top: 22px;
+    padding-bottom: 14px;
+    padding-left: 22px;
+    padding-right: 22px;
+  }
+
+  .eyebrow {
+    color: #6b5a00;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 1.4px;
+  }
+
+  .eyebrow:dark {
+    color: #f5d90a;
+  }
+
+  .heading {
+    color: #1c1d20;
+    font-size: 30px;
+    font-weight: 700;
+    line-height: 1.2;
+  }
+
+  .heading:dark {
+    color: #fafaf7;
+  }
+
+  .status {
+    color: #3a3b40;
+    font-size: 22px;
+    line-height: 1.35;
+    min-height: 60px;
+  }
+
+  .status:dark {
+    color: #dddfe3;
+  }
+
+  .button {
+    justify-content: flex-start;
+    margin-left: 22px;
+    margin-right: 22px;
+    margin-bottom: 14px;
+  }
+
+  .last {
+    margin-bottom: 22px;
+  }
+
+  .button-label {
+    transform-translate-y: 1px;
+  }
+</style>
+<Panel class="panel-root">
+  <div class="panel-content">
+    <div class="eyebrow">KINETIQO</div>
+    <div class="heading">Calibration</div>
+    <span id="calib-status" class="status">Loading...</span>
+  </div>
+  <Button id="calib-button" class="button">
+    <ButtonIcon>
+      <Ruler></Ruler>
+    </ButtonIcon>
+    <ButtonLabel id="calib-button-label" class="button-label">Calibrate</ButtonLabel>
+  </Button>
+  <Button id="xr-button" class="button last">
+    <ButtonIcon>
+      <RectangleGoggles></RectangleGoggles>
+    </ButtonIcon>
+    <ButtonLabel class="button-label">Enter VR</ButtonLabel>
+  </Button>
+  <Button id="exit-button" class="button last" style="display: none">
+    <ButtonIcon>
+      <LogOut></LogOut>
+    </ButtonIcon>
+    <ButtonLabel class="button-label">Exit to Browser</ButtonLabel>
+  </Button>
+</Panel>
